@@ -1,3 +1,8 @@
+```mermaid
+graph TD
+A[Hello] --> B[Mermaid Test]
+```
+
 # 🚀 Production GitOps Platform
 
 A production-style GitOps platform built using **Docker**, **Kubernetes (Kind)**, **Helm**, **ArgoCD**, and **GitHub Actions**.
