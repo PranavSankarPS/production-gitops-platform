@@ -66,7 +66,8 @@ production-gitops-platform/
 └── README.md
 ---
 
-````markdown
+
+```
 ## 🏗️ Architecture Diagram
 
 ```mermaid
