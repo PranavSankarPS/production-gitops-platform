@@ -82,3 +82,80 @@ flowchart TD
     H --> I[Service - NodePort]
     G --> J[Prometheus & Grafana Monitoring]
 ```
+---
+
+## 🔄 GitOps Workflow
+
+1. Developer pushes application or configuration changes to GitHub.
+
+2. GitHub Actions runs the CI pipeline:
+   - Checks out the source code
+   - Installs application dependencies
+   - Validates Python code
+   - Builds the Docker image
+
+3. ArgoCD continuously monitors the GitHub repository.
+
+4. When changes are detected:
+   - ArgoCD pulls the latest Helm chart configuration
+   - Synchronizes the desired state with Kubernetes
+   - Updates application resources automatically
+
+5. Kubernetes manages application availability using Deployments and Pods.
+
+---
+
+## ☸️ Kubernetes Deployment
+
+The application is deployed on a local Kubernetes cluster using Kind.
+
+Kubernetes resources:
+
+- Deployment
+  - Manages application replicas
+  - Ensures pods remain available
+
+- Service
+  - Exposes the application using NodePort
+
+- Helm Chart
+  - Packages Kubernetes manifests
+  - Provides reusable deployment configuration
+
+---
+
+## 📸 Project Screenshots
+
+### GitHub Actions CI Pipeline
+
+GitHub Actions automatically validates the application and builds the Docker image after code changes.
+
+![GitHub Actions CI](docs/screenshots/github-actions-ci.png)
+
+
+### ArgoCD GitOps Dashboard
+
+ArgoCD monitors the Git repository and synchronizes the application state with Kubernetes.
+
+![ArgoCD Dashboard](docs/screenshots/argocd-dashboard.png)
+
+
+### Kubernetes Deployment
+
+Application pods running successfully inside the Kubernetes cluster.
+
+![Kubernetes Pods](docs/screenshots/kubernetes-pods.png)
+
+
+### Helm Deployment
+
+Helm release managing the Kubernetes application deployment.
+
+![Helm Release](docs/screenshots/helm-release.png)
+
+
+### GitHub Repository Structure
+
+Project organization containing application code, Helm charts, ArgoCD configuration, and CI workflow.
+
+![Repository Structure](docs/screenshots/github-structure.png)
