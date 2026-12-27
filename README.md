@@ -61,6 +61,19 @@ production-gitops-platform/
 └── README.md
 ---
 
+The outer ` ```` ` is preventing GitHub from rendering Mermaid.
+
+---
+
+## Fix it
+
+Open `README.md`.
+
+Replace the entire diagram section with exactly this:
+
+````markdown
+---
+
 ## 🏗️ Architecture Diagram
 
 ```mermaid
